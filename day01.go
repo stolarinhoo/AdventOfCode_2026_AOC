@@ -13,7 +13,7 @@ import (
 type day1 struct{}
 
 func (day1) readData() []string {
-	data, _ := os.ReadFile("day1_data.txt")
+	data, _ := os.ReadFile("day01_data.txt")
 	return strings.Split(string(data), "\n")
 }
 

@@ -9,7 +9,7 @@ import (
 type day2 struct{}
 
 func (day2) readData() string {
-	data, err := os.ReadFile("day2_data.txt")
+	data, err := os.ReadFile("day02_data.txt")
 	if err != nil {
 		log.Fatal(err)
 	}
