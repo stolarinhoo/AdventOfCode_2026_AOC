@@ -56,19 +56,18 @@ func (self day3) Solution_2() {
 						if grid[secondRow][secondCol] != '#' {
 							continue
 						}
-						
 						xShift := secondCol - c
-							yShift := secondRow - r
+						yShift := secondRow - r
 
-							thirdRow := secondRow + xShift
-							thirdCol := secondCol - yShift
+						thirdRow := secondRow + xShift
+						thirdCol := secondCol - yShift
 
-							fourthRow := thirdRow - yShift
-							fourthCol := thirdCol - xShift
+						fourthRow := thirdRow - yShift
+						fourthCol := thirdCol - xShift
 
-							if thirdRow < len(grid) && fourthCol >= 0 && grid[thirdRow][thirdCol] == '#' && grid[fourthRow][fourthCol] == '#' {
-								counter++
-							}
+						if thirdRow < len(grid) && fourthCol >= 0 && grid[thirdRow][thirdCol] == '#' && grid[fourthRow][fourthCol] == '#' {
+							counter++
+						}
 					}
 				}
 
