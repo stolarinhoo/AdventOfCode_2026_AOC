@@ -7,7 +7,7 @@
 | 01  | ⭐ | ⭐ | [Solution](day01.go) |
 | 02  | ⭐ | ⭐ | [Solution](day02.go) |
 | 03  | ⭐ | ⭐ | [Solution](day03.go) |
-| 04  | ❌  | ❌  |  |
+| 04  | ⭐ | ⭐ | [Solution](day04.go) |
 | 05  | ❌  | ❌  |  |
 | 06  | ❌  | ❌  |  |
 | 07  | ❌  | ❌  |  |
