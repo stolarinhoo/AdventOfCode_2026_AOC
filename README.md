@@ -8,7 +8,7 @@
 | 02  | ⭐ | ⭐ | [Solution](day02.go) |
 | 03  | ⭐ | ⭐ | [Solution](day03.go) |
 | 04  | ⭐ | ⭐ | [Solution](day04.go) |
-| 05  | ❌  | ❌  |  |
+| 05  | ⭐ | ⭐ | [Solution](day05.go) |
 | 06  | ❌  | ❌  |  |
 | 07  | ❌  | ❌  |  |
 | 08  | ❌  | ❌  |  |
